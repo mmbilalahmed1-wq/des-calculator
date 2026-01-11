@@ -1,0 +1,49 @@
+body{
+    background-image: url(./pngtree-rolling-red-dice-with-poker-chips-on-a-casino-table-vibrant-image_16862919.jpg);
+   display: flex;
+align-items: center;
+     justify-content: center;
+   
+}
+
+
+.cal{
+    background: #0ca999;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 80px rgba(226, 152, 77, 0.2);
+  }
+  
+  input {
+    width: 95%;
+    height: 50px;
+    
+    text-align: right;
+    margin-bottom: 10px;
+     padding: 5px; 
+  }
+  
+  .but{
+    display: grid;
+    grid-template-columns:repeat(4,50px);
+   gap: 20px;
+  }
+  
+   button {
+    height: 40px;
+     font-size: 2em; 
+  
+  }
+  
+  button:hover {
+    background: #11e4f8;
+    color: gray;
+  } 
+  
+
+  button:focus {
+    box-shadow:0 0 10px 10px rgb(53, 248, 255);
+  }
+
+
+
